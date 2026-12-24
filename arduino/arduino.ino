@@ -111,7 +111,7 @@ void ReadCommands(){
     if (command_id == 1 ){
       int start_index = strtol(data.substring(4, 10).c_str(), nullptr, 2);
       int end_index = strtol(data.substring(10, 16).c_str(), nullptr, 2);
-      int r = strtol(data.substring(17, 24 ).c_str(), nullptr, 2);
+      int r = strtol(data.substring(16, 24 ).c_str(), nullptr, 2);
       int g = strtol(data.substring(24, 32 ).c_str(), nullptr, 2);
       int b = strtol(data.substring(32, 40 ).c_str(), nullptr, 2);
 
